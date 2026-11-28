@@ -84,7 +84,7 @@ const Navbar = ({ onOpenPopup }) => {
                   <a href="#home">Home</a>
                 </li>
                 <li onClick={handleMenu}>
-                  <a href="#about">About</a>
+                  <a href="#pricing">Pricing</a>
                 </li>
                 <li onClick={handleMenu}>
                   <a href="#works">How It Works</a>

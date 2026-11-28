@@ -10,7 +10,7 @@ const Pricing = () => {
         <div className="flex flex-col justify-center gap-24 md:flex-row">
           <div className="flex flex-col gap-12">
             <div>
-              <h2 className="mb-6 text-6xl font-semibold">Pricing</h2>
+              <h2 className="mb-6 text-6xl font-semibold tracking-tight">Pricing</h2>
               <p className="max-w-xs text-sm text-black/40">
                 Take a look at some of our recent projects to see how we've
                 helped businesses like yours succeed online.

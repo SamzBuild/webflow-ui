@@ -13,28 +13,28 @@ const FAQ = () => {
               Questions
             </h3>
           </div>
-          <divs>
-            <details className="mb-5 w-xl rounded-md bg-white p-4">
-              <summary className="">How can I contact Inkyy Team?</summary>
+          <div>
+            <details className="mb-5 w-full rounded-md bg-white p-4 md:w-xl">
+              <summary>How can I contact Inkyy Team?</summary>
               You can reach us through our contact form on our website or by
               emailing us at <strong>hello@inkyy.com</strong> We typically
               respond within 24 hours.
             </details>
-            <details className="mb-5 w-xl rounded-md bg-white p-4">
+            <details className="mb-5 w-full rounded-md bg-white p-4 md:w-xl">
               <summary>What services do you offer?</summary>
             </details>
-            <details className="mb-5 w-xl bg-white p-4">
+            <details className="mb-5 w-full rounded-md bg-white p-4 md:w-xl">
               <summary>Do you provide website maintenance services?</summary>
             </details>
-            <details className="mb-5 w-xl rounded-md bg-white p-4">
+            <details className="mb-5 w-full rounded-md bg-white p-4 md:w-xl">
               <summary>
                 How long does it take to design and develop a website?
               </summary>
             </details>
-            <details className="mb-5 w-xl rounded-md bg-white p-4">
+            <details className="mb-5 w-full rounded-md bg-white p-4 md:w-xl">
               <summary>Do you require a deposit for projects?</summary>
             </details>
-          </divs>
+          </div>
         </div>
       </Container>
     </Section>

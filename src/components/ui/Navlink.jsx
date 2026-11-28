@@ -7,8 +7,8 @@ const Navlink = () => {
       link: "#home",
     },
     {
-      name: "About",
-      link: "#about",
+      name: "Pricing",
+      link: "#pricing",
     },
     {
       name: "How It Works",

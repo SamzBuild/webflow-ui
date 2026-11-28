@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 
 const Pricing = () => {
   return (
-    <Section id="about">
+    <Section id="pricing">
       <Container>
         <div className="flex flex-col justify-center gap-24 md:flex-row">
           <div className="flex flex-col gap-12">
@@ -20,7 +20,9 @@ const Pricing = () => {
               <h3 className="text-2xl font-semibold tracking-tight md:text-4xl">
                 Let's Schedule <br className="hidden md:block" /> a Meeting
               </h3>
-              <Button text="Schedule Meeting" />
+              <a href="#contact">
+                <Button text="Schedule Meeting" />
+              </a>
             </div>
           </div>
           <div className="flex w-full max-w-xl flex-col items-start justify-between gap-5 rounded-md bg-white px-16 py-8">
@@ -130,12 +132,12 @@ const Pricing = () => {
               </li>
             </ul>
             <div className="flex w-full items-center justify-between rounded-md bg-[#D6DDED] px-8 py-2">
-              <h4 className="text-4xl font-bold">
+              <h4 className="text-xl font-bold md:text-4xl">
                 $3,250
                 <span className="text-base font-normal"> /mo</span>
               </h4>
               <span>
-                <ArrowRight size={32} />
+                <ArrowRight size={28} />
               </span>
             </div>
           </div>

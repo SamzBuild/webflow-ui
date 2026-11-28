@@ -20,7 +20,9 @@ const Hero = () => {
           >
             Awesome UI Dark Template for Webflow Agency
           </motion.h1>
-          <Button style="bg-gray-900 text-white hover:bg-gray-800 hover:text-white" text="Get in Touch" variant="black" />
+          <a href="#contact">
+            <Button style="bg-gray-900 text-white hover:bg-gray-800 hover:text-white" text="Get in Touch" variant="black" />
+          </a>
         </div>
       </Container>
     </div>

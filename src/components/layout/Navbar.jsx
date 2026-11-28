@@ -3,7 +3,7 @@ import Button from "../ui/Button";
 import Navlink from "../ui/Navlink";
 import { motion } from "motion/react";
 
-const Navbar = () => {
+const Navbar = ({ onOpenPopup }) => {
   const [isOpen, setIsOpen] = useState(false);
   function handleMenu() {
     setIsOpen(!isOpen);
@@ -52,8 +52,8 @@ const Navbar = () => {
 
         {/* nav CTA */}
         <div className="hidden lg:block">
-          <Button variant="black" text="SignIn" />
-          <Button text="Sign Up" />
+          <Button variant="black" text="Sign In" onClick={() => onOpenPopup("sign-in")} />
+          <Button text="Sign Up" onClick={() => onOpenPopup("sign-up")} />
         </div>
 
         {/* Hamburger icon mobile */}
@@ -80,22 +80,22 @@ const Navbar = () => {
           <div className="absolute top-14 left-0 w-full border-b border-neutral-500 bg-white px-4 py-6">
             <nav>
               <ul className="font-inter flex flex-col gap-6 text-xl text-black">
-                <li>
+                <li onClick={handleMenu}>
                   <a href="#home">Home</a>
                 </li>
-                <li>
+                <li onClick={handleMenu}>
                   <a href="#about">About</a>
                 </li>
-                <li>
+                <li onClick={handleMenu}>
                   <a href="#works">How It Works</a>
                 </li>
-                <li>
+                <li onClick={handleMenu}>
                   <a href="#services">Services</a>
                 </li>
               </ul>
               <div className="mt-8">
-                <Button black="bg-gray-700" text="SignIn" />
-                <Button variant="purple" text="Sign Up" />
+                <Button variant="black" text="Sign In" onClick={() => onOpenPopup("sign-in")} />
+                <Button variant="purple" text="Sign Up" onClick={() => onOpenPopup("sign-up")} />
               </div>
             </nav>
           </div>

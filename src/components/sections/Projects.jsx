@@ -26,7 +26,7 @@ const Projects = () => {
         Take a look at some of our recent projects to see how we've helped
         businesses like yours succeed online.
       </motion.p>
-      <div className="flex flex-col items-center justify-center gap-16 md:flex-row md:overflow-x-clip">
+      <div className="flex flex-col items-center justify-center gap-16 md:flex-row md:overflow-x-scroll relative" id="projects">
         <motion.div
           initial={{ opacity: 0, x: -5 }}
           whileInView={{ opacity: 1, x: 0 }}

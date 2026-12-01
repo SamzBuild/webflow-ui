@@ -52,18 +52,25 @@ const Popup = ({ mode, onClose, onModeChange }) => {
             text="Already Have Account? Click here"
             variant="black"
             style="mt-2"
-            onClick={()=>{onModeChange("sign-in")}}
+            onClick={() => {
+              onModeChange("sign-in");
+            }}
           />
         ) : (
           <Button
             text="Don't have a Account? Sign up Now!"
             variant="black"
             style="mt-2"
-            onClick={()=>{onModeChange("sign-up")}}
+            onClick={() => {
+              onModeChange("sign-up");
+            }}
           />
         )}
-        <form className="mt-16 flex w-full flex-col gap-4" noValidate>
-          <label htmlFor="email" className="flex flex-col">
+        <form
+          className="mt-16 flex w-full flex-col items-start gap-4"
+          noValidate
+        >
+          <label htmlFor="email" className="flex flex-col w-full">
             <input
               type="email"
               id="email"
@@ -73,7 +80,7 @@ const Popup = ({ mode, onClose, onModeChange }) => {
               className="focus:ring-primary rounded-md border border-gray-300 px-4 py-2 focus:ring-2 focus:outline-none"
             />
           </label>
-          <label htmlFor="password" className="flex flex-col">
+          <label htmlFor="password" className="flex w-full flex-col">
             <input
               type="password"
               id="password"
@@ -84,7 +91,7 @@ const Popup = ({ mode, onClose, onModeChange }) => {
             />
           </label>
           {isSignUp && (
-            <label htmlFor="confirm-password" className="flex flex-col">
+            <label htmlFor="confirm-password" className="flex w-full flex-col">
               <input
                 type="password"
                 id="confirm-password"
@@ -95,12 +102,12 @@ const Popup = ({ mode, onClose, onModeChange }) => {
               />
             </label>
           )}
-          <a
-            href=""
-            className="text-sm text-blue-500 hover:underline hover:underline-offset-2"
-          >
-            Forgot your password?
-          </a>
+          <Button
+
+            text="Forget Your Password? Click here"
+            variant="black"
+            
+          />
 
           {error && <p className="text-red-400">{error}</p>}
 
@@ -108,8 +115,9 @@ const Popup = ({ mode, onClose, onModeChange }) => {
             text={isSignUp ? "Sign up" : "Sign in"}
             btnType="submit"
             onClick={handleSubmit}
+            style="w-full"
           />
-          <div className="mt-8 flex flex-col gap-2">
+          <div className="mt-8 flex w-full flex-col gap-2">
             <p>Or {isSignUp ? "sign up" : "sign in"} with</p>
             <Button text="Google" />
           </div>

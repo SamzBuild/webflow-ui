@@ -1,69 +1,47 @@
 import { useState } from "react";
 import Button from "../ui/Button";
 import Navlink from "../ui/Navlink";
-import { motion } from "motion/react";
+import Logo from "../ui/Logo";
+import { whatsappLink } from "../data/constants";
 
-const Navbar = ({ onOpenPopup }) => {
+const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   function handleMenu() {
     setIsOpen(!isOpen);
   }
 
   return (
-    <header className="fixed z-10 w-full md:py-4 md:bg-none">
-      <div className="relative mx-auto flex w-full max-w-7xl items-center justify-between rounded-md bg-white px-4 py-2 lg:py-4">
+    <header className="fixed z-10 w-full md:bg-none md:py-4">
+      <div className="relative mx-auto flex w-full items-center justify-between rounded-md px-4 py-2 md:px-8 lg:px-32 lg:py-4">
         {/* logo */}
-        <motion.a
-          href=""
-          whileHover={{
-            scale: 1.05,
-            y: -8,
-            rotate: 2,
-          }}
-        >
-          <div className="flex items-center justify-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-md bg-black">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                xmlns:xlink="http://www.w3.org/1999/xlink"
-                height="20px"
-                width="20px"
-                version="1.1"
-                id="Capa_1"
-                viewBox="0 0 398.528 398.528"
-                xml:space="preserve"
-                className="fill-white"
-              >
-                <g>
-                  <path d="M315.232,9.015C311.883,3.276,305.681,0,298.244,0h-91.308c-10.9,0-22.224,7.113-26.93,16.924   L83.17,218.041c-3.162,6.56-2.967,13.518,0.471,19.037c3.463,5.568,9.592,8.811,16.859,8.966l71.662,0.902l-51.877,129.675   c-1.276,3.235-3.959,10.014,0.821,16.981c2.089,3.056,5.674,4.926,9.364,4.926h0.837c6.999,0,11.217-5.308,13.241-7.868   L312.176,180.17c7.153-8.966,4.202-17.013,3.121-19.354c-1.122-2.243-5.625-9.592-17.046-9.592h-53.34l69.8-122.985   C318.37,21.752,318.573,14.729,315.232,9.015z" />
-                </g>
-              </svg>
-            </div>
-            <span className="font-heading text-2xl font-semibold">
-              FasterUI
-            </span>
-          </div>
-        </motion.a>
+        <Logo />
 
         {/* navlinks deskotop */}
-        <nav className="hidden lg:block">
+        <nav className="hidden xl:block">
           <Navlink />
         </nav>
 
         {/* nav CTA */}
-        <div className="hidden lg:block">
-          <Button variant="black" text="Sign In" onClick={() => onOpenPopup("sign-in")} />
-          <Button text="Sign Up" onClick={() => onOpenPopup("sign-up")} />
+        <div className="hidden xl:block">
+          <Button
+            text="Book A Call"
+            className="inline-block px-12 py-6 xl:text-2xl"
+            href={whatsappLink()}
+          />
         </div>
 
         {/* Hamburger icon mobile */}
-        <div className="lg:hidden">
-          <button onClick={handleMenu}>
+        <div className="xl:hidden">
+          <button
+            onClick={handleMenu}
+            aria-label="Toggle Menu"
+            aria-expanded={isOpen}
+          >
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
               fill="none"
-              className="h-10 w-10"
+              className="h-10 w-10 md:h-12 md:w-12 lg:h-14 lg:w-14"
             >
               <path
                 fillRule="evenodd"
@@ -87,15 +65,14 @@ const Navbar = ({ onOpenPopup }) => {
                   <a href="#pricing">Pricing</a>
                 </li>
                 <li onClick={handleMenu}>
-                  <a href="#works">How It Works</a>
+                  <a href="#works">Recent Works</a>
                 </li>
                 <li onClick={handleMenu}>
                   <a href="#services">Services</a>
                 </li>
               </ul>
               <div className="mt-8">
-                <Button variant="black" text="Sign In" onClick={() => onOpenPopup("sign-in")} />
-                <Button variant="purple" text="Sign Up" onClick={() => onOpenPopup("sign-up")} />
+                <Button text="Book A Call" className="inline-block px-8 py-2" href={whatsappLink()} />
               </div>
             </nav>
           </div>

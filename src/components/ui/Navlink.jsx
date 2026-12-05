@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 
-const Navlink = () => {
+const Navlink = ({ className }) => {
   const navs = [
     {
       name: "Home",
@@ -11,7 +11,7 @@ const Navlink = () => {
       link: "#pricing",
     },
     {
-      name: "How It Works",
+      name: "Recent Works",
       link: "#works",
     },
     {
@@ -20,14 +20,16 @@ const Navlink = () => {
     },
   ];
   return (
-    <ul className="flex gap-12 rounded-lg border-2 border-white bg-neutral-50 px-10 py-2 text-lg text-neutral-500">
+    <ul
+      className={`flex gap-20 rounded-lg bg-white/80 px-20 py-6 text-2xl text-neutral-400 backdrop-blur-sm ${className}`}
+    >
       {navs.map((nav, idx) => {
         return (
           <li key={idx}>
             <motion.a
               initial={{ opacity: 0, y: -50 }}
-              animate={{ opacity: 1, y: 1 }}
-              className="hover:text-primary inline-block transition-transform duration-300 hover:-translate-y-1"
+              animate={{ opacity: 1, y: 0 }}
+              className="hover:text-secondary/90 inline-block transition-transform duration-300 hover:-translate-y-1 hover:font-medium"
               href={nav.link}
             >
               {nav.name}

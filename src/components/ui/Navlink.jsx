@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 
-const Navlink = ({ className }) => {
+const Navlink = ({ className="" }) => {
   const navs = [
     {
       name: "Home",

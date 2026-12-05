@@ -2,6 +2,7 @@ import Section from "../layout/Section";
 import Container from "../layout/Container";
 import Button from "../ui/Button";
 import { pricingRightCard } from "../data/pricingRightCard";
+import { MoveRight } from "lucide-react";
 
 const Pricing = () => {
   return (
@@ -10,9 +11,9 @@ const Pricing = () => {
         <div className="flex flex-col justify-center gap-24 md:flex-row">
           <div className="flex flex-col gap-12">
             <div>
-              <h2 className="mb-6 text-6xl font-semibold tracking-tight xl:text-7xl">
+              <h3 className="mb-6 text-6xl font-semibold tracking-tight xl:text-7xl">
                 Pricing
-              </h2>
+              </h3>
               <p className="max-w-xs text-sm text-black/70">
                 One simple monthly price. No hidden costs. Cancel any time.
               </p>
@@ -30,9 +31,9 @@ const Pricing = () => {
             </div>
           </div>
           <div className="flex w-full max-w-2xl flex-col items-start justify-between gap-4 rounded-md bg-white px-10 py-8">
-            <h2 className="text-2xl font-medium lg:text-4xl">
+            <h3 className="text-2xl font-medium lg:text-4xl">
               {pricingRightCard.title}
-            </h2>
+            </h3>
             <p className="lg:max-w-md">{pricingRightCard.description}</p>
             <div className="grid grid-cols-1 gap-y-5 font-normal md:text-lg lg:grid-cols-2 lg:gap-x-4">
               {pricingRightCard.advantage.map((content) => {
@@ -59,6 +60,10 @@ const Pricing = () => {
                   </li>
                 );
               })}
+            </div>
+            <div className="w-full flex bg-gray-200 justify-around items-center py-4 rounded-md">
+              <p className="text-4xl font-medium">3,280$</p>
+              <MoveRight size={38}/>
             </div>
           </div>
         </div>

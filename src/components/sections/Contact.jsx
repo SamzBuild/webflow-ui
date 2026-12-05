@@ -34,7 +34,7 @@ const Contact = () => {
     <Section>
       <Container>
         <motion.div className="mx-auto max-w-2xl scroll-mt-24" id="contact">
-          <motion.h3
+          <motion.h2
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5 }}
@@ -42,7 +42,7 @@ const Contact = () => {
             id="contact"
           >
             Let's Get In Touch
-          </motion.h3>
+          </motion.h2>
           <form onSubmit={formSubmission} className="flex flex-col" noValidate>
             <label htmlFor="email" className="font-medium">
               email
@@ -94,7 +94,7 @@ const Contact = () => {
               text="Get In Touch"
               className="inline-block px-8 py-4"
             />
-            <p className="text-sm text-gray-500">This opens WhatsApp</p>
+            <p className="text-sm text-gray-700">This opens WhatsApp</p>
           </form>
         </motion.div>
       </Container>

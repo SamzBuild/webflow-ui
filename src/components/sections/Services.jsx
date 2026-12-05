@@ -3,6 +3,7 @@ import Section from "../layout/Section";
 import { easeInOut, motion } from "motion/react";
 import { servicesData } from "../data/serviceData";
 
+
 const Services = () => {
   return (
     <Section id="services" className="scroll-mt-24">
@@ -18,6 +19,7 @@ const Services = () => {
         </motion.h2>
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-3 lg:grid-rows-2 lg:gap-6">
           {servicesData.map((content) => {
+            let Icon = content.svg
             return (
               <motion.div
                 initial={{ opacity: 0, y: 100 }}
@@ -28,21 +30,7 @@ const Services = () => {
                 key={content.title}
               >
                 <div className="flex h-10 w-10 items-center justify-center rounded-md bg-gray-100 md:h-12 md:w-12">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    className="h-6 w-6 md:h-12 md:w-12"
-                  >
-                    <path
-                      d="M12 4V5M12 19V20M5.07178 8L5.9378 8.5M18.0622 15.5L18.9282 16M18.9282 7.99999L18.0622 8.49999M5.93781 15.5L5.07178 16M16 12C16 9.79086 14.2091 8 12 8C9.79084 8 7.99998 9.79086 7.99998 12C7.99998 14.2091 9.79084 16 12 16C14.2091 16 16 14.2091 16 12Z"
-                      stroke="#252432"
-                      strokeWidth={1.5}
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
+                  <Icon className="text-secondary h-6 w-6 md:h-8 md:w-8" strokeWidth={1.5} />
                 </div>
                 <h3 className="font-heading text-xl font-semibold md:text-3xl">
                   {content.title}

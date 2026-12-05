@@ -14,11 +14,11 @@ const FAQ = () => {
               alt="Frequently Asked Questions"
               className="absolute -top-5 left-0 max-w-36 md:top-10 lg:top-36 xl:top-0 xl:max-w-full"
             />
-            <h3 className="font-heading mb-5 text-3xl font-bold tracking-tight md:text-6xl">
+            <h2 className="font-heading mb-5 text-3xl font-bold tracking-tight md:text-6xl">
               Frequently <br className="hidden md:block" /> Asked{" "}
               <br className="hidden md:block" />
               Questions
-            </h3>
+            </h2>
           </div>
           <div>
             {faqs.map((content) => {
@@ -30,7 +30,7 @@ const FAQ = () => {
                   {content.description}
 
                   <summary className="rounded-md bg-white py-2 font-medium">
-                    {content.question}
+                    <p>{content.question}</p>
                   </summary>
                 </details>
               );

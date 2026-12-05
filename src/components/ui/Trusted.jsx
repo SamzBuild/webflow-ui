@@ -23,8 +23,8 @@ const Trusted = () => {
           </div>
           <div>
             <h3 className="text-xl font-semibold md:text-2xl xl:text-4xl">
-              5.0 <span className="text-black/30">Based On </span>145
-              <span className="text-black/30"> Reviews</span>
+              5.0 <span className="text-black/60">Based On </span>145
+              <span className="text-black/60"> Reviews</span>
             </h3>
             <span>⭐⭐⭐⭐⭐</span>
           </div>

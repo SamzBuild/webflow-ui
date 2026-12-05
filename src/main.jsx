@@ -4,7 +4,7 @@ import "./index.css";
 import App from "./App.jsx";
 
 createRoot(document.getElementById("root")).render(
-  <MotionConfig>
+  <MotionConfig reducedMotion="user">
     <App />
   </MotionConfig>,
 );

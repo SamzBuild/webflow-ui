@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Button from "../ui/Button";
 import Navlink from "../ui/Navlink";
 import Logo from "../ui/Logo";
@@ -6,12 +6,24 @@ import { whatsappLink } from "../data/constants";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   function handleMenu() {
     setIsOpen(!isOpen);
   }
 
+  useEffect(() => {
+    const handleScroll = () => setIsScrolled(window.scrollY > 0);
+
+    handleScroll(); // Set the right background on initial render
+    window.addEventListener("scroll", handleScroll, { passive: true });
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
+
   return (
-    <header className="fixed z-10 w-full md:bg-none md:py-4">
+    <header
+      className={`${isScrolled ? "bg-white" : "bg-transparent"} fixed z-10 w-full md:bg-none md:py-4`}
+    >
       <div className="relative mx-auto flex w-full items-center justify-between rounded-md px-4 py-2 md:px-8 lg:px-32 lg:py-4">
         {/* logo */}
         <Logo />
@@ -72,7 +84,11 @@ const Navbar = () => {
                 </li>
               </ul>
               <div className="mt-8">
-                <Button text="Book A Call" className="inline-block px-8 py-2" href={whatsappLink()} />
+                <Button
+                  text="Book A Call"
+                  className="inline-block px-8 py-2"
+                  href={whatsappLink()}
+                />
               </div>
             </nav>
           </div>

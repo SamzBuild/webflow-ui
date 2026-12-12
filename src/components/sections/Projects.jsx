@@ -3,9 +3,12 @@ import mintro from "../../assets/images/mintro.webp";
 import adworks from "../../assets/images/adworks.webp";
 import samzbuild from "../../assets/images/samzbuild.webp";
 import bg from "../../assets/images/bg.webp";
+import { useRef } from "react";
 import { easeInOut, motion } from "motion/react";
 
 const Projects = () => {
+  const projectsViewport = useRef(null);
+
   return (
     <Section id="works" className="scroll-mt-24">
       <div>
@@ -31,30 +34,41 @@ const Projects = () => {
         easy for visitors to get in touch.
       </motion.p>
       <div
-        className="relative flex flex-col items-center justify-center gap-10 md:overflow-x-scroll xl:flex-row"
+        ref={projectsViewport}
+        className="relative overflow-hidden"
         id="projects"
+        aria-label="Recent projects. Drag or swipe horizontally to browse."
       >
-        <div className="flex w-full max-w-5xl shrink-0 items-center justify-center rounded-md bg-white p-8">
-          <img
-            src={mintro}
-            alt="mintro - Food landing page"
-            className="w-full rounded-md"
-          />
-        </div>
-        <div className="flex w-full max-w-5xl shrink-0 items-center justify-center rounded-md bg-white p-8">
-          <img
-            src={samzbuild}
-            alt="samzbuild - Portfolio website"
-            className="w-full rounded-md"
-          />
-        </div>
-        <div className="flex w-full max-w-5xl shrink-0 items-center justify-center rounded-md bg-white p-8">
-          <img
-            src={adworks}
-            alt="adworks - Advertising website"
-            className="w-full rounded-md"
-          />
-        </div>
+        <motion.div
+          drag="x"
+          dragConstraints={projectsViewport}
+          dragElastic={0.08}
+          dragMomentum
+          whileTap={{ cursor: "grabbing" }}
+          className="flex w-max cursor-grab touch-pan-y gap-6"
+        >
+          <div className="flex w-[min(85vw,64rem)] shrink-0 items-center justify-center rounded-md bg-white p-8">
+            <img
+              src={mintro}
+              alt="mintro - Food landing page"
+              className="w-full rounded-md"
+            />
+          </div>
+          <div className="flex w-[min(85vw,64rem)] shrink-0 items-center justify-center rounded-md bg-white p-8">
+            <img
+              src={samzbuild}
+              alt="samzbuild - Portfolio website"
+              className="w-full rounded-md"
+            />
+          </div>
+          <div className="flex w-[min(85vw,64rem)] shrink-0 items-center justify-center rounded-md bg-white p-8">
+            <img
+              src={adworks}
+              alt="adworks - Advertising website"
+              className="w-full rounded-md"
+            />
+          </div>
+        </motion.div>
       </div>
     </Section>
   );

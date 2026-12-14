@@ -10,7 +10,7 @@ const Projects = () => {
   const projectsViewport = useRef(null);
 
   return (
-    <Section id="works" className="scroll-mt-24">
+    <Section id="works" className="scroll-mt-28">
       <div>
         <img src={bg} alt="" className="absolute top-0 xl:left-250" />
       </div>

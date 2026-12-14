@@ -6,7 +6,7 @@ import { servicesData } from "../data/serviceData";
 
 const Services = () => {
   return (
-    <Section id="services" className="scroll-mt-24">
+    <Section id="services" className="scroll-mt-32">
       <Container>
         <motion.h2
           initial={{ opacity: 0, x: 200 }}

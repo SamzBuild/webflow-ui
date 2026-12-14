@@ -6,7 +6,7 @@ import { MoveRight } from "lucide-react";
 
 const Pricing = () => {
   return (
-    <Section id="pricing" className="scroll-mt-24">
+    <Section id="pricing" className="scroll-mt-48">
       <Container>
         <div className="flex flex-col justify-center gap-24 md:flex-row">
           <div className="flex flex-col gap-12">

@@ -33,7 +33,7 @@ const Contact = () => {
   return (
     <Section>
       <Container>
-        <motion.div className="mx-auto max-w-2xl scroll-mt-24" id="contact">
+        <motion.div className="mx-auto max-w-2xl scroll-mt-48" id="contact">
           <motion.h2
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
